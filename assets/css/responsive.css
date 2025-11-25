@@ -1,0 +1,621 @@
+/* ===================================
+   AuraSync AI - Responsive Stylesheet
+   Mobile-First Responsive Design
+   =================================== */
+
+/* ============================================
+   BREAKPOINT STRATEGY (2025 Standards)
+   ============================================
+   Mobile:      < 576px  (default)
+   Tablet:      576px - 768px
+   Desktop:     768px - 1024px
+   Large:       1024px - 1440px
+   XL:          > 1440px
+   ============================================ */
+
+/* ============================================
+   BASE MOBILE STYLES (< 576px)
+   Applied by default in style.css
+   ============================================ */
+
+/* ============================================
+   MOBILE MENU (Hamburger Animation)
+   ============================================ */
+
+@media screen and (max-width: 1023px) {
+    
+    /* Navigation Mobile Adjustments */
+    .nav__menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 400px;
+        height: 100vh;
+        background: rgba(18, 24, 40, 0.98);
+        backdrop-filter: blur(20px);
+        padding: var(--space-3xl) var(--space-xl);
+        transition: right 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        z-index: 1001;
+        overflow-y: auto;
+        box-shadow: -4px 0 24px rgba(0, 0, 0, 0.5);
+    }
+    
+    .nav__menu.show-menu {
+        right: 0;
+    }
+    
+    .nav__list {
+        flex-direction: column;
+        gap: var(--space-xl);
+        margin-bottom: var(--space-2xl);
+    }
+    
+    .nav__link {
+        font-size: var(--font-size-lg);
+        padding: var(--space-sm) 0;
+        display: block;
+    }
+    
+    /* Hamburger Toggle Button */
+    .nav__toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 28px;
+        height: 22px;
+        cursor: pointer;
+        z-index: 1002;
+    }
+    
+    .nav__toggle span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background: var(--color-text-primary);
+        border-radius: 2px;
+        transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        transform-origin: center;
+    }
+    
+    /* Hamburger to X Animation [web:45][web:48] */
+    .nav__menu.show-menu ~ .nav__actions .nav__toggle span:nth-child(1) {
+        transform: translateY(9.5px) rotate(45deg);
+    }
+    
+    .nav__menu.show-menu ~ .nav__actions .nav__toggle span:nth-child(2) {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    
+    .nav__menu.show-menu ~ .nav__actions .nav__toggle span:nth-child(3) {
+        transform: translateY(-9.5px) rotate(-45deg);
+    }
+    
+    /* Close Button Inside Menu */
+    .nav__close {
+        display: block;
+        position: absolute;
+        top: var(--space-lg);
+        right: var(--space-lg);
+        width: 32px;
+        height: 32px;
+        cursor: pointer;
+    }
+    
+    .nav__close span {
+        position: absolute;
+        width: 100%;
+        height: 3px;
+        background: var(--color-text-primary);
+        border-radius: 2px;
+        top: 50%;
+        left: 0;
+    }
+    
+    .nav__close span:nth-child(1) {
+        transform: translateY(-50%) rotate(45deg);
+    }
+    
+    .nav__close span:nth-child(2) {
+        transform: translateY(-50%) rotate(-45deg);
+    }
+    
+    /* Hide desktop-only nav actions in mobile menu */
+    .nav__menu .nav__actions {
+        display: none;
+    }
+}
+
+/* ============================================
+   SMALL MOBILE (< 576px)
+   ============================================ */
+
+@media screen and (max-width: 575px) {
+    
+    /* Typography Scaling [web:39][web:40] */
+    :root {
+        --font-size-5xl: 2rem;
+        --font-size-4xl: 1.75rem;
+        --font-size-3xl: 1.5rem;
+        --font-size-2xl: 1.25rem;
+    }
+    
+    /* Container */
+    .container {
+        padding: 0 var(--space-sm);
+    }
+    
+    /* Section Spacing */
+    .section {
+        padding: var(--space-2xl) 0;
+    }
+    
+    /* Header */
+    .header {
+        height: 70px;
+    }
+    
+    :root {
+        --header-height: 70px;
+    }
+    
+    .nav__logo {
+        font-size: var(--font-size-xl);
+    }
+    
+    .nav__actions .btn {
+        padding: var(--space-xs) var(--space-md);
+        font-size: var(--font-size-sm);
+    }
+    
+    .nav__actions .btn--outline {
+        display: none; /* Hide Sign In on very small screens */
+    }
+    
+    /* Hero Section */
+    .hero .container {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+        text-align: center;
+    }
+    
+    .hero__title {
+        font-size: var(--font-size-4xl);
+        min-height: 100px;
+    }
+    
+    .hero__description {
+        font-size: var(--font-size-base);
+        max-width: 100%;
+    }
+    
+    .hero__buttons {
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+    
+    .hero__buttons .btn {
+        width: 100%;
+    }
+    
+    .hero__stats {
+        flex-direction: column;
+        gap: var(--space-lg);
+        align-items: center;
+    }
+    
+    .stat-number {
+        font-size: var(--font-size-2xl);
+    }
+    
+    .hero__visual {
+        order: -1; /* Move visual above content on mobile [web:44] */
+    }
+    
+    /* Features Grid */
+    .features__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+    
+    .feature-card {
+        padding: var(--space-lg);
+    }
+    
+    /* Pricing Grid */
+    .pricing__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+    
+    .pricing-card {
+        padding: var(--space-lg);
+    }
+    
+    /* CTA Section */
+    .cta__buttons {
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+    
+    .cta__buttons .btn {
+        width: 100%;
+    }
+    
+    /* Footer */
+    .footer__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+    
+    .footer__bottom {
+        flex-direction: column;
+        gap: var(--space-md);
+        text-align: center;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    .newsletter-form .btn {
+        width: 100%;
+    }
+}
+
+/* ============================================
+   TABLET (576px - 767px) [web:40][web:43]
+   ============================================ */
+
+@media screen and (min-width: 576px) and (max-width: 767px) {
+    
+    /* Hero Section */
+    .hero .container {
+        grid-template-columns: 1fr;
+        gap: var(--space-2xl);
+    }
+    
+    .hero__title {
+        font-size: var(--font-size-5xl);
+    }
+    
+    .hero__buttons {
+        justify-content: center;
+    }
+    
+    .hero__stats {
+        justify-content: center;
+    }
+    
+    /* Features Grid - 2 columns [web:44] */
+    .features__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Pricing Grid - 1 column on tablet portrait */
+    .pricing__grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    /* Footer */
+    .footer__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ============================================
+   TABLET LANDSCAPE / SMALL DESKTOP (768px - 1023px)
+   ============================================ */
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    
+    /* Hero Section */
+    .hero .container {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-2xl);
+    }
+    
+    .hero__title {
+        font-size: var(--font-size-4xl);
+    }
+    
+    .hero__stats {
+        flex-wrap: wrap;
+        gap: var(--space-lg);
+    }
+    
+    /* Features Grid - 2 columns */
+    .features__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Pricing Grid - 2 columns for tablet landscape [web:44] */
+    .pricing__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Featured pricing card spans full width on 2-col layout */
+    .pricing-card--featured {
+        grid-column: span 2;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    /* Footer */
+    .footer__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ============================================
+   DESKTOP (1024px - 1439px) [web:39][web:43]
+   ============================================ */
+
+@media screen and (min-width: 1024px) {
+    
+    /* Navigation - Show full desktop nav */
+    .nav__toggle,
+    .nav__close {
+        display: none;
+    }
+    
+    .nav__menu {
+        position: static;
+        width: auto;
+        height: auto;
+        background: transparent;
+        padding: 0;
+        overflow: visible;
+        box-shadow: none;
+    }
+    
+    .nav__list {
+        flex-direction: row;
+    }
+    
+    /* Hero Section */
+    .hero .container {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-3xl);
+    }
+    
+    /* Features Grid - 3 columns on desktop [web:44] */
+    .features__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    /* Pricing Grid - 3 columns */
+    .pricing__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .pricing-card--featured {
+        grid-column: auto;
+        transform: scale(1.05);
+    }
+    
+    /* Footer */
+    .footer__grid {
+        grid-template-columns: 2fr 1fr 1fr 2fr;
+    }
+    
+    /* Hover Effects - Only on desktop [web:47] */
+    .feature-card:hover {
+        transform: translateY(-8px);
+    }
+    
+    .btn:hover {
+        transform: translateY(-2px);
+    }
+}
+
+/* ============================================
+   LARGE DESKTOP (1440px+)
+   ============================================ */
+
+@media screen and (min-width: 1440px) {
+    
+    /* Increase container max-width for large screens */
+    .container {
+        max-width: 1320px;
+    }
+    
+    /* Enhanced Typography */
+    :root {
+        --font-size-5xl: 3.5rem;
+        --font-size-4xl: 2.75rem;
+    }
+    
+    /* Hero Section */
+    .hero .container {
+        gap: var(--space-3xl);
+    }
+    
+    .hero__title {
+        font-size: 3.5rem;
+    }
+    
+    /* Features Grid - Maintain 3 columns but with more space */
+    .features__grid {
+        gap: var(--space-2xl);
+    }
+    
+    /* Pricing Grid */
+    .pricing__grid {
+        gap: var(--space-2xl);
+    }
+}
+
+/* ============================================
+   ULTRA-WIDE SCREENS (1920px+)
+   ============================================ */
+
+@media screen and (min-width: 1920px) {
+    
+    .container {
+        max-width: 1600px;
+    }
+    
+    /* Larger section spacing */
+    .section {
+        padding: var(--space-3xl) 0 calc(var(--space-3xl) * 1.5);
+    }
+}
+
+/* ============================================
+   TOUCH DEVICE OPTIMIZATIONS [web:44][web:47]
+   ============================================ */
+
+@media (hover: none) and (pointer: coarse) {
+    
+    /* Increase touch target sizes [web:44] */
+    .btn {
+        min-height: 48px;
+        padding: var(--space-md) var(--space-xl);
+    }
+    
+    .nav__link {
+        padding: var(--space-md) 0;
+    }
+    
+    /* Remove hover effects on touch devices [web:47] */
+    .feature-card:hover {
+        transform: none;
+    }
+    
+    .btn:hover {
+        transform: none;
+    }
+    
+    /* Larger tap targets for form inputs */
+    .newsletter-input,
+    input,
+    button {
+        min-height: 48px;
+        font-size: 16px; /* Prevents iOS zoom on focus */
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY - REDUCED MOTION [web:44]
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .typing-cursor {
+        animation: none;
+    }
+    
+    .reveal-on-scroll {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    
+    /* Hide non-essential elements */
+    .header,
+    .nav,
+    #particle-canvas,
+    .footer,
+    .btn,
+    .cta {
+        display: none;
+    }
+    
+    /* Optimize for print */
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .section {
+        page-break-inside: avoid;
+    }
+    
+    /* Show URLs for links */
+    a[href^="http"]:after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+        color: #666;
+    }
+}
+
+/* ============================================
+   LANDSCAPE ORIENTATION ADJUSTMENTS
+   ============================================ */
+
+@media screen and (max-width: 767px) and (orientation: landscape) {
+    
+    /* Reduce hero height on mobile landscape */
+    .hero {
+        min-height: auto;
+        padding: var(--space-2xl) 0;
+    }
+    
+    .hero__title {
+        min-height: auto;
+    }
+    
+    /* Adjust header height */
+    .header {
+        height: 60px;
+    }
+    
+    :root {
+        --header-height: 60px;
+    }
+}
+
+/* ============================================
+   HIGH DPI / RETINA DISPLAYS
+   ============================================ */
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    
+    /* Sharper borders and shadows for retina */
+    .feature-card,
+    .pricing-card {
+        border-width: 0.5px;
+    }
+    
+    /* Optimize canvas rendering */
+    #particle-canvas {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* ============================================
+   DARK MODE SUPPORT (System Preference)
+   Template already dark, but adding override
+   ============================================ */
+
+@media (prefers-color-scheme: light) {
+    
+    /* Optional: Provide light mode override
+       Currently designed as dark-first */
+    
+    /* Uncomment if light mode variant needed:
+    
+    body {
+        --color-bg-primary: #ffffff;
+        --color-text-primary: #1a1f35;
+    }
+    
+    */
+}

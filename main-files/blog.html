@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AuraSync AI Blog - Latest insights on artificial intelligence, machine learning, and automation trends">
+    <title>Blog - AuraSync AI</title>
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                <span class="logo-text">Aura</span><span class="logo-accent">Sync</span>
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="services.html" class="nav__link">Features</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="blog.html" class="nav__link active">Blog</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            
+            <div class="nav__actions">
+                <a href="#" class="btn btn--outline">Sign In</a>
+                <a href="#" class="btn btn--primary">Get Started</a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="main">
+        
+        <!-- Blog Hero -->
+        <section class="page-hero section">
+            <div class="container">
+                <div class="page-hero__content">
+                    <span class="section__tag">Our Blog</span>
+                    <h1 class="page-hero__title">Insights on AI & Automation</h1>
+                    <p class="page-hero__description">
+                        Expert perspectives, industry trends, and practical guides to help you master 
+                        AI-powered automation.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Blog Filters -->
+        <section class="blog-listing section">
+            <div class="container">
+                <div class="blog-filters">
+                    <button class="filter-btn active" data-filter="all">All Posts</button>
+                    <button class="filter-btn" data-filter="ai">AI & ML</button>
+                    <button class="filter-btn" data-filter="automation">Automation</button>
+                    <button class="filter-btn" data-filter="tutorials">Tutorials</button>
+                    <button class="filter-btn" data-filter="case-studies">Case Studies</button>
+                </div>
+                
+                <!-- Blog Grid -->
+                <div class="blog__grid">
+                    
+                    <!-- Blog Post 1 -->
+                    <article class="blog-card reveal-on-scroll" data-category="ai">
+                        <div class="blog-card__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="blog-card__category">AI & ML</span>
+                                <span>•</span>
+                                <time datetime="2025-11-20">Nov 20, 2025</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-single.html">The Future of Large Language Models in Enterprise</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                Exploring how LLMs are transforming business operations with practical 
+                                use cases and implementation strategies for 2026.
+                            </p>
+                            <div class="blog-card__footer">
+                                <span class="reading-time">8 min read</span>
+                                <a href="blog-single.html" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 2 -->
+                    <article class="blog-card reveal-on-scroll" data-category="automation">
+                        <div class="blog-card__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="blog-card__category">Automation</span>
+                                <span>•</span>
+                                <time datetime="2025-11-18">Nov 18, 2025</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-single.html">10 Workflows You Can Automate Today</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                From email responses to data processing, discover automation opportunities 
+                                hiding in plain sight within your daily operations.
+                            </p>
+                            <div class="blog-card__footer">
+                                <span class="reading-time">6 min read</span>
+                                <a href="blog-single.html" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 3 -->
+                    <article class="blog-card reveal-on-scroll" data-category="tutorials">
+                        <div class="blog-card__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="blog-card__category">Tutorials</span>
+                                <span>•</span>
+                                <time datetime="2025-11-15">Nov 15, 2025</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-single.html">Building Your First AI Agent: A Step-by-Step Guide</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                Learn how to create intelligent agents that can interact with APIs, 
+                                make decisions, and execute complex tasks autonomously.
+                            </p>
+                            <div class="blog-card__footer">
+                                <span class="reading-time">12 min read</span>
+                                <a href="blog-single.html" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 4 -->
+                    <article class="blog-card reveal-on-scroll" data-category="case-studies">
+                        <div class="blog-card__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="blog-card__category">Case Studies</span>
+                                <span>•</span>
+                                <time datetime="2025-11-12">Nov 12, 2025</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-single.html">How FinTech Startup Reduced Costs by 60% with AI</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                A deep dive into how one company leveraged AuraSync AI to automate 
+                                customer support and streamline operations.
+                            </p>
+                            <div class="blog-card__footer">
+                                <span class="reading-time">10 min read</span>
+                                <a href="blog-single.html" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 5 -->
+                    <article class="blog-card reveal-on-scroll" data-category="ai">
+                        <div class="blog-card__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="blog-card__category">AI & ML</span>
+                                <span>•</span>
+                                <time datetime="2025-11-08">Nov 8, 2025</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-single.html">Understanding Neural Networks: From Theory to Practice</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                Breaking down complex ML concepts into digestible insights that help you 
+                                make informed decisions about AI implementation.
+                            </p>
+                            <div class="blog-card__footer">
+                                <span class="reading-time">15 min read</span>
+                                <a href="blog-single.html" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 6 -->
+                    <article class="blog-card reveal-on-scroll" data-category="automation">
+                        <div class="blog-card__image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="blog-card__category">Automation</span>
+                                <span>•</span>
+                                <time datetime="2025-11-05">Nov 5, 2025</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-single.html">The ROI of Intelligent Automation: Real Numbers</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                Data-driven analysis of automation ROI across industries, including 
+                                time savings, cost reduction, and productivity gains.
+                            </p>
+                            <div class="blog-card__footer">
+                                <span class="reading-time">7 min read</span>
+                                <a href="blog-single.html" class="read-more">Read More</a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <!-- Newsletter CTA -->
+        <section class="cta section">
+            <div class="container">
+                <div class="cta__content reveal-on-scroll">
+                    <h2 class="cta__title">Never Miss an Update</h2>
+                    <p class="cta__text">Subscribe to our newsletter for weekly AI insights and product updates</p>
+                    <form class="newsletter-form" id="blog-newsletter" style="max-width: 500px; margin: 0 auto;">
+                        <input type="email" placeholder="Your email address" required class="newsletter-input">
+                        <button type="submit" class="btn btn--primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <span class="logo-text">Aura</span><span class="logo-accent">Sync</span>
+                    </a>
+                    <p class="footer__description">
+                        Next-generation AI-powered SaaS platform for intelligent automation.
+                    </p>
+                </div>
+                
+                <div class="footer__links">
+                    <h4 class="footer__title">Product</h4>
+                    <ul class="footer__list">
+                        <li><a href="services.html">Features</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__links">
+                    <h4 class="footer__title">Company</h4>
+                    <ul class="footer__list">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__newsletter">
+                    <h4 class="footer__title">Stay Updated</h4>
+                    <p>Get the latest AI insights delivered to your inbox.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Your email" required class="newsletter-input">
+                        <button type="submit" class="btn btn--primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2025 AuraSync AI. All rights reserved.</p>
+                <div class="footer__social">
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="../assets/js/main.js"></script>
+    
+</body>
+</html>
